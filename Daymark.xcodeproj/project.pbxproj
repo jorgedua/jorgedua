@@ -1,0 +1,46 @@
+// !$*UTF8*$!
+{
+ archiveVersion = 1;
+ classes = {};
+ objectVersion = 77;
+ objects = {
+  D00000000000000000000001 = {isa = PBXProject; buildConfigurationList = D00000000000000000000002; compatibilityVersion = "Xcode 16.0"; developmentRegion = en; knownRegions = (en,Base); mainGroup = D00000000000000000000003; productRefGroup = D00000000000000000000004; projectDirPath = ""; projectRoot = ""; targets = (D00000000000000000000005);};
+  D00000000000000000000002 = {isa = XCConfigurationList; buildConfigurations = (D00000000000000000000006,D00000000000000000000007); defaultConfigurationName = Release;};
+  D00000000000000000000003 = {isa = PBXGroup; children = (D00000000000000000000008,D00000000000000000000004); sourceTree = "<group>";};
+  D00000000000000000000004 = {isa = PBXGroup; children = (D00000000000000000000009); name = Products; sourceTree = "<group>";};
+  D00000000000000000000005 = {isa = PBXNativeTarget; buildConfigurationList = D0000000000000000000000A; buildPhases = (D0000000000000000000000B); buildRules = (); dependencies = (); fileSystemSynchronizedGroups = (D00000000000000000000008); name = Daymark; productName = Daymark; productReference = D00000000000000000000009; productType = "com.apple.product-type.application";};
+  D00000000000000000000006 = {isa = XCBuildConfiguration; buildSettings = {SDKROOT = iphoneos; SWIFT_OPTIMIZATION_LEVEL = "-Onone";}; name = Debug;};
+  D00000000000000000000007 = {isa = XCBuildConfiguration; buildSettings = {SDKROOT = iphoneos;}; name = Release;};
+  D00000000000000000000008 = {isa = PBXFileSystemSynchronizedRootGroup; path = Daymark; sourceTree = "<group>";};
+  D00000000000000000000009 = {isa = PBXFileReference; explicitFileType = wrapper.application; path = Daymark.app; sourceTree = BUILT_PRODUCTS_DIR;};
+  D0000000000000000000000A = {isa = XCConfigurationList; buildConfigurations = (D0000000000000000000000C,D0000000000000000000000D); defaultConfigurationName = Release;};
+  D0000000000000000000000B = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0;};
+  D0000000000000000000000C = {isa = XCBuildConfiguration; name = Debug; buildSettings = {
+  PRODUCT_BUNDLE_IDENTIFIER = local.daymark.personal;
+  PRODUCT_NAME = Daymark;
+  SWIFT_VERSION = 5.0;
+  IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+  TARGETED_DEVICE_FAMILY = 1;
+  GENERATE_INFOPLIST_FILE = YES;
+  INFOPLIST_KEY_NSCalendarsFullAccessUsageDescription = "Display calendar events, copy blocks and sync times and titles for tasks you choose to link.";
+  INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+  INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+  CODE_SIGN_STYLE = Automatic;
+  MARKETING_VERSION = 1.0;
+  CURRENT_PROJECT_VERSION = 1;
+  };};
+  D0000000000000000000000D = {isa = XCBuildConfiguration; name = Release; buildSettings = {
+  PRODUCT_BUNDLE_IDENTIFIER = local.daymark.personal;
+  PRODUCT_NAME = Daymark;
+  SWIFT_VERSION = 5.0;
+  IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+  TARGETED_DEVICE_FAMILY = 1;
+  GENERATE_INFOPLIST_FILE = YES;
+  INFOPLIST_KEY_NSCalendarsFullAccessUsageDescription = "Display calendar events, copy blocks and sync times and titles for tasks you choose to link.";
+  INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+  INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+  CODE_SIGN_STYLE = Automatic;
+  MARKETING_VERSION = 1.0;
+  CURRENT_PROJECT_VERSION = 1;
+  };};
+ }; rootObject = D00000000000000000000001; }
